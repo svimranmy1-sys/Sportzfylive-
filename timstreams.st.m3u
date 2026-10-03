@@ -1,0 +1,633 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.abcotvs.com/dip/images/11479454_011822-cc-abc-generic-thumb-img.jpg",ABC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/54050058d44a013865b62c4d2074742c20cb9110f1559a7dfd3054c24d5c118e/1788888743/abc.m3u8
+#EXTINF:-1 tvg-logo="https://theacc.com/images/2018/11/30/ACCN_Launch.png",ACC Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ad33183bc5ca5b8084539ebc59dd6622fac9c0915afa1b77a5fcb9b272ecf4c0/1788888744/acc-network.m3u8
+#EXTINF:-1 tvg-logo="https://www.aetv.com/assets/images/aetv/generic-thumb.jpg",AE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/1b0e54f8f87a77a7505d8dffeeafed622c48fdb3788539306e2555a7a5c6ff9f/1788888745/ae.m3u8
+#EXTINF:-1 tvg-logo="https://tvseriesfinale.com/wp-content/uploads/2014/08/amc02.jpg",AMC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ccc21b90ec925fe54cae1a735f5abfa93a26cca1a6e98d246a6a7716cd65d0e1/1788888746/amc.m3u8
+#EXTINF:-1 tvg-logo="https://payload.cargocollective.com/1/10/342209/9724942/AHC_15a_3_1340_c.jpg",American Heroes Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ffb39ed7d7bb1a30acb8b759d9b5f34ba7178aed70b5aa5d2915aad4fc9dd4a4/1788888747/american-heroes-channel.m3u8
+#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/disp/f9ee57107702215.5facf9f601507.jpg",Animal Planet
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c1e6e0562599317cfdf4f5c8b1a89fe601bebffc78c224ce147b562196e344bf/1788888748/animal-planet.m3u8
+#EXTINF:-1 tvg-logo="https://www.hcc.net/wp-content/uploads/2012/06/AXS_TV_BlueWhite.jpg",AXS TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/3bbd7b61ad93167b7e3f761c31e2ea9c2d5e7dedacc60604fc498e10a3fa66b5/1788888749/axs-tv.m3u8
+#EXTINF:-1 tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2024/11/bbc-america-logo.jpg",BBC America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/65b0e38f27d63f45759da9c40a74ae384d77e8d2a42e30b109754c5aa05c7530/1788888750/bbc-america.m3u8
+#EXTINF:-1 tvg-logo="https://ichef.bbci.co.uk/images/ic/1200x675/p0dkt7rv.jpg",BBC One London
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/8a3fba9262aa46bb8972fd11af77150a3b91afb782c72b3cb3f4045b44a6765b/1788888751/bbc-one-london.m3u8
+#EXTINF:-1 tvg-logo="https://ichef.bbci.co.uk/images/ic/1200x675/p0bvs8dg.jpg",BBC Two
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a85361dc50139b75f664770911d756c6e1540bfc8655f2243df850bcc6b2d544/1788888752/bbc-two.m3u8
+#EXTINF:-1 tvg-logo="https://assets-us-01.kc-usercontent.com/31dbcbc6-da4c-0033-328a-d7621d0fa726/1318873e-8501-4f79-bb69-182d741cf9ad/beIN%20SPORTS%20Portada.jpg?ver=03-06-2025?w=3840&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;q=75",beIN Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/98746a571c41fe35fc17d40ed2eb45b54201c3209feeb3a179a55bfea134b55a/1788888752/bein-sports.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",beIN Sports Francais 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f072f5ce52e47f2ee8e7f560faab159bd7f22a25aa65271d1713f979920329fd/1788888753/bein-sports-francais-1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",beIN Sports Francais 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f2b895096dfe391a69cdb42f2a0bb0dc6bc99a312a0d46fab82037a1147e9a80/1788888754/bein-sports-francais-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",beIN Sports Francais 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/434f1eab391c04c79692d170a693928b0fb615945743bf21befd65279ccaa6d3/1788888755/bein-sports-francais-3.m3u8
+#EXTINF:-1 tvg-logo="https://barrettmedia.com/wp-content/uploads/2024/07/Big-Ten-Network-BTN-Logo.jpg",Big Ten Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ede3772001dee4a7a23960f35835ed565b87e5c1a92341c01439b77d16e676d9/1788888756/big-ten-network.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2024/08/05120702/Boomerang.jpg",Boomerang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d8abdc56ae129b968e98f10dab6bc268749416e0e702cedf53d31ccf924c833f/1788888757/boomerang.m3u8
+#EXTINF:-1 tvg-logo="https://www.bravotv.com/sites/bravo/files/2024/05/bravo-logo-2jpg.jpg",Bravo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/e435621f0659d9887595bceecfe262f5a045e81e5e8c50a891346c067a664c98/1788888758/bravo.m3u8
+#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2016/10/Cartoon-Network-logo.jpg",Cartoon Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/9b2febcd7e50768d70ccdd2c1f11c1057e62d5a22efd3597174ad8e22cdb3e96/1788888801/cartoon-network.m3u8
+#EXTINF:-1 tvg-logo="https://static.files.bbci.co.uk/core/website/assets/static/childrens-web/images/metadata/cbeebies-poster-1024x576.8eb27aa32e.png",CBeebies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/70918195d4fbc49d525c10516834b2430dbbe5e52683ed2d420f56ee0eae71a7/1788888802/cbeebies.m3u8
+#EXTINF:-1 tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg",CBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/7e154f991777d0a815fd275ccbf4002ef4d11284630b567134454882791ef2ea/1788888802/cbs.m3u8
+#EXTINF:-1 tvg-logo="https://www.paramountshop.com/cdn/shop/files/cbssportsnetwork-mobile-min.png",CBS Sports Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b25570f41aac32b2c130774041a011ff3fb352e4fce145bf9af21881f00de562/1788888804/cbs-sports-network.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.versantmedia.com/versantmedia/styles/newsroom/s3/2025-11/cnbc%281600x900%29.png",CNBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/140e2950e2edab88e0b472b9dd51fd50d0a024814d6f2c7b84b9c52505de58b8/1788888805/cnbc.m3u8
+#EXTINF:-1 tvg-logo="https://wwwimage-us.pplusstatic.com/base/files/seo/og-brand-comedy-central.jpg?format=webp",Comedy Central
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f4c9606d2151ed42002d5d331a69de9c34fe5a11c801c5065dc46a1e83d19e73/1788888806/comedy-central.m3u8
+#EXTINF:-1 tvg-logo="https://www.wavy.com/wp-content/uploads/sites/3/2024/08/cw-logo-white-on-blue-wavy-background.jpg?w=1280",CW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/88791101a5023272422ecb8edeea9ebb17aacb0de7853c4f131c2510da85b05f/1788888807/cw.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=12dpnhddhmpm71228raanhyxs2_image-header_pDach_1723627450000&amp;amp;amp;amp;amp;amp;amp;quality=70",DAZN 1 Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/8e85b2c4a1d9a8b15e1a21654fa7785d1cb355a1c0efb31763bf11fb278143c9/1788888808/dazn-1-germany.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1ni1lpwjtnxmr1xklfoptrt2mz_image-header_pDach_1723628653000",DAZN 2 Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/be77f405271879e000cea0e28515040276abf730b897a52a441788606461dfbe/1788888809/dazn-2-germany.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=pterrit4f2xu1pa2r6x87y5e9_image-header_pIt_1724315365000&amp;amp;amp;amp;amp;amp;amp;quality=70",DAZN 1 Italia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b1ecc38135b451544ca48a1f461e165c4ad0e999d41eeb2e41d393d7cbf4ede7/1788888810/dazn-1-italia.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=hn9vkic8rbfi1ndrym8sw2qh7_image-header_pEs_1723035920000",DAZN 1 Spain
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/6d3a41505bebdf08057edf5f765b016a573f14431aaf11bf71710fc465e7122c/1788888811/dazn-1-spain.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=2ouwtae8ad7l1fxviow9bowpk_image-header_pEs_1723118632000&amp;amp;amp;amp;amp;amp;amp;quality=70",DAZN 2 Spain
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b12b013533418d3ef932c1a78a57c446e97d5866db9296668456681094329c0e/1788888812/dazn-2-spain.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1o4eamzb4env61ddc8wv4ra06l_image-header_pRow_1720521601000&amp;amp;amp;amp;amp;amp;quality=70",DAZN 1 Portugal
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/e66ae996545509453cd5103bee166b7f5ddce1143990ad5f245ff5f49a4c97d8/1788888813/dazn-1-portugal.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1owzb99m9mnzy15hjxolpukwul_image-header_pUs_1771501796000&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",DAZN 1 USA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c34eea58427cf99c5a53a3bf2848b826d31e9c5dd4406c74a98bcaaa8e1be454/1788888814/dazn-1-usa.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=14ln25pmjdv031ejxsmg8dczsu_image-header_pEs_1723117975000&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",DAZN F1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/527033334238adbf774acfc900337c2b31511b02306cbde8ae50f2f608dede7f/1788888815/dazn-f1.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1weziux6zy5mb16pev002ax1yu_image-header_pEs_1723118324000",DAZN LaLiga
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a7e79b1ace49f8a5bc700ba52b6bd4a882c07d87a4a1e03364807f1e0a348cb2/1788888816/dazn-laliga.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2rbB1jc/e35d6be84084fed1d756c39242f13163.webp",Discovery Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/263dd4b1525056e5c405bcafada91727c755e15f0971cfe14276159262084207/1788888817/discovery-channel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wFmT9Q5t/Discovery-Family-ID-Let-s-Go-Yellow.webp",Discovery Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f470476396409b6a8b59e6e266f7ab66424d085bfeb0c0df0bb1b442ce1e8725/1788888818/discovery-family.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/20MgSXjy/featured-Image-1767979538707.jpg",Discovery Turbo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c472ddb2bc83c7cce3362de1a62b934494bed01ee08533320ea355ef75c1cb2c/1788888819/discovery-turbo.m3u8
+#EXTINF:-1 tvg-logo="https://vignette4.wikia.nocookie.net/logopedia/images/9/93/Disney_Channel_Original_2014.png/revision/latest?cb=20140705213010",Disney Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/7b05fdc21dbd2160ed0be3799c6ff81c8ffcc46479a9d0180f135c068ae27fa9/1788888820/disney-channel.m3u8
+#EXTINF:-1 tvg-logo="https://thewaltdisneycompany.com/app/uploads/2021/02/021221_Disney-Junior-10th-Anniversary-00.jpg",Disney Junior
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/6e8c6d5ff459e888feaa1961faefe97dd1cf96073e195cb5b3fb01276aca51b3/1788888821/disney-junior.m3u8
+#EXTINF:-1 tvg-logo="https://www.laughingplace.com/uploads/2015/10/d128457e3b3ab8c050f306aa8e23666b9b05d3cc.jpg",Disney XD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ba023ddd0eb212881b1cf24a609a2e1ebd87dcf69262d9ad64c8ca5e6641b145/1788888822/disney-xd.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/100659.png",Eleven Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a24082c423177c0a31461c0308d59cdd687abe7bd5bb55e375f13103dac3c720/1788888823/eleven-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/100659.png",Eleven Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/108ed54528f3784cb1664873433ec1cb7a08b85a6e55ceee3c7fbec164522f41/1788888824/eleven-sports-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/100659.png",Eleven Sports 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/cddc71f0a11614d70fa128786d156022fdb39bc2a91ca9826317b8d9e4dbee60/1788888825/eleven-sports-3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/100659.png",Eleven Sports 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/43fb8747c1407196d00b50224a1d23463d41a950944493d24d565abc3cf6119d/1788888826/eleven-sports-4.m3u8
+#EXTINF:-1 tvg-logo="https://a1.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fespn_logos%2Fespn_red.png",ESPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/eb0ece3242912db62a43d483c9b5ce97dfbff589edcac9643e5aa98841851122/1788888827/espn.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7zHmbbz/i.png",ESPN Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/cd2764030c379a64cca1d1c7d1f06eeefaee590456bc67dd0b31f934244b0245/1788888828/espn-deportes.m3u8
+#EXTINF:-1 tvg-logo="https://discgolf.ultiworld.com/wp-content/uploads/2020/10/ESPN2.png",ESPN2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/eedae92b7c8b2b7ba51a2410635ad73649c9dd411f0430e7c516ac64ff597e99/1788888829/espn2.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5h4LGFHq/image.png",ESPNEWS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a4d716c1c38e8e462ca0b225e65138809627018f109c76ce1df5f2283a4fd794/1788888830/espnews.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Lh5jHVDm/ESPNU-logo-1-jpg.webp",ESPNU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/0df58d7f943fcb099316eca1f2fb9485ff1e16553a161da6cb613547e1b1f976/1788888831/espnu.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WcnZbYf/food-network-jpg.jpg",Food Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/e0f63582f8f3231c39d5e0b71d3a2a5760a73af5a93539ea3cfb3269c287e184/1788888832/food-network.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8JdwqP4/foxusa.png",Fox
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/307ff5e3b7d4497710d26f95b1e9d9420b5fb178dc120ef97ca14a7312d94b57/1788888832/fox.m3u8
+#EXTINF:-1 tvg-logo="https://foxsports-wordpress-www-prsupports-prod.s3.amazonaws.com/uploads/sites/2/2016/12/LOGO-DEPORTES-1040x585.jpg",Fox Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d5ba3f1bfeb4857a95786a893f61e5eeef5dff3089650580d087a957d9657cd2/1788888834/fox-deportes.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/2015_Fox_Sports_1_logo.svg/1280px-2015_Fox_Sports_1_logo.svg.png",Fox Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d893e4a0adac559d9600f63ab9f2e15c079199a6ebaec8d92e29de719f682de4/1788888835/fox-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/1280px-FS2_logo_2015.svg.png",Fox Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/0c976b50bc8b6a17763192db1091d927eeb3a0e5e51a41e5b99e099c427b3a75/1788888836/fox-sports-2.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xS4MkGSL/image.webp",Fox Sports 503
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/26f0accffbcc412cd6e2f9069e5be8f872f184899e9879105c660034fa847284/1788888854/fox-sports-503.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prKZGNLt/image.webp",Fox Sports 505
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a10d002b8d4aacc352765554c2fb13e43a93f3bd7fc1926fe60323a708cc4aa9/1788888863/fox-sports-505.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Swks4Lmj/image.webp",Fox Sports 506
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/21617d79586e703abd5a0b5f1ff4439bfb2f610bb75c1cd3e43beed05772b655/1788888864/fox-sports-506.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7d6VgDVL/image.webp",Fox Sports 507
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/9b508099fe5a87cdd111306370f3bb0d836edb84bb250b7557b2af8c9d8f6eed/1788888865/fox-sports-507.m3u8
+#EXTINF:-1 tvg-logo="https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/gold-fx-channel-logo-1.jpg",FX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b766a0c541114b395962ed23ba07ac46394bf7387f7abf48d29af1ee86a8acfc/1788888867/fx.m3u8
+#EXTINF:-1 tvg-logo="https://www.awn.com/sites/default/files/styles/original/public/image/featured/50716-buster-creates-brand-id-new-fxm-programming-block_0.jpg",FXM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/bf0b413a6152a958d70969a912fe4bcf0ade985cccd660752e523909070510c6/1788888867/fxm.m3u8
+#EXTINF:-1 tvg-logo="https://thestreamable.com/media/pages/channels/fxx/b6fc72ce3d-1756344305/fxx-banner-1536x864-crop.png",FXX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/50d651f83236100a12999ff7071f1f432a2a8aaf698990135999acd6a1aac648/1788888868/fxx.m3u8
+#EXTINF:-1 tvg-logo="https://d2z00kf51ll94q.cloudfront.net//archive/2023/large/ADC102_BCD021B_0.jpg",Freeform
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/08fd915cdc635c2700b9de16621bb14dc0d6e2da87642365bffc7e72f3835a6b/1788888869/freeform.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/go3sport.png",Go3 Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/761182408d805d87904c26e9ed808dcee395d32a9d8b0a339ec3ee9e329d5e9c/1788888870/go3-sport-1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/go3sport.png",Go3 Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/67623dc5bbeee4adfac61c5a61bc4ede103fbf7d7a0798fcfdfa27c3e2cf565f/1788888871/go3-sport-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/go3sport.png",Go3 Sport 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/45a7cd19466363c69a828515c752907a5c6ad308f481703e344a57a0389f1a4e/1788888872/go3-sport-3.m3u8
+#EXTINF:-1 tvg-logo="https://corporate.comcast.com/media/img/1000w/2020/01/corporate_golf-channel-16x9-social.jpg",GOLF Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/2c1e02724ee7da1ebd5b70cfb5c28d85033aafbc1f067f8d26f9773e968634f7/1788888873/golf-channel.m3u8
+#EXTINF:-1 tvg-logo="https://static.hbo.com/2021-11/hbo-static-1920.jpg",HBO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/11f5171c006e81109279389483448738d9ded200f08479a23cec50d96331b970/1788888874/hbo.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvinsider.com/wp-content/uploads/2022/03/hbo-comedy.png",HBO Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/1b765a360ed444a85155d3459a8dff69bf2ff70cdb77a7ba19d945d970ca42e9/1788888875/hbo-comedy.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Qv2Mz3ZB/https-archive-images-prod-global-a201836-reutersmedia-net-2016-10-30-LYNXMPEC9-T08-O.avif",HBO Drama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f1b21af482f306285d879142176062cffa582c2c6664a6873f8de40167766af1/1788888876/hbo-drama.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TMzmbVYq/maxresdefault.jpg",HBO Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/44151fdb656ddc24ebea254e87e2e11902db27e73da2e682ba1afb4dd5e1b102/1788888877/hbo-latino.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Qv2Mz3ZB/https-archive-images-prod-global-a201836-reutersmedia-net-2016-10-30-LYNXMPEC9-T08-O.avif",HBO Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/471c5812a2a2255ea4f97036539fd69761aeca249ad85573f6eefa1fc5e12a2a/1788888878/hbo-movies.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gbtDnLhS/hgtv-jpg.jpg",HGTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/360eac861f264c0e8c49a88e40150e7497ca40d3b7c845d5eed1032932b5084b/1788888879/hgtv.m3u8
+#EXTINF:-1 tvg-logo="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w2208/mlb/xtkynqe5wgtzaddnsus2.jpg",MLB Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/83ee370c830b800e9e057533575c32f47c45b713754fb808bddf420be2f00dcc/1788888880/mlb-network.m3u8
+#EXTINF:-1 tvg-logo="https://sportbikesincmag.com/wp-content/uploads/2024/11/New-MotoGP-Logo-sportbikesincmag.com-4.jpg",MotoGP Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/caba9329036d3f3b8c00dee849dc4e9a89b1253a216fd9ba69640a4e207bcab8/1788888880/motogp-channel.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",Movistar Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/73db26dcef0deba4bd0a5a2d75a0f87ef921b0a9aeb51b0b454c16607145b302/1788888881/movistar-deportes.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",Movistar Deportes 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/13ce6cb3ad5b0ed5b061964038334f55a378726c8773c8d619a827fcdd5656ac/1788888883/movistar-deportes-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",Movistar Deportes 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/1c8d816fee8345ac313e8257148c2241e9a39a8ff9ce6b319c5a68440ae3bbce/1788888883/movistar-deportes-3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistarlaliga.png",Movistar LaLiga
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b5797be52d85c95532e16534bba8899efa5cd40277e400e4cbca63e9f4429f8e/1788888884/movistar-laliga.m3u8
+#EXTINF:-1 tvg-logo="https://imagenes.hobbyconsolas.com/uploads/imagenes/2026/05/11/6a01f2422d3b19-96205427.jpeg",Movistar Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/46028834ddcce7db4285aead3c7bc3db63b6c58b15696258b64869f8f8e351d3/1788888885/movistar-plus.m3u8
+#EXTINF:-1 tvg-logo="https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/mtv-logo-1.jpg",MTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/5224a62aa26e3dbb08e7fe3c7d50a142ce4b513eb015328cd4edbdce348b92eb/1788888886/mtv.m3u8
+#EXTINF:-1 tvg-logo="https://static.cdn.turner.com/styles/header_image_1500x500_cropped/s3/nba-tv-16x9-1.jpg?itok=6H8mrlyR",NBA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b070c33c8d8081727e953b7035d8c17c0ca2e5e54d10f415fd5365e99f27fa4f/1788888887/nba-tv.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/zP42nmS7MRj2kvBqNEs8CE.jpg",NBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ad022ee3e8a6b72b47a9d8e67d9f5313371a1aa6c02dfdd2dcf38070e3261347/1788888888/nbc.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/d7jWexxhtezRZ6ryLHyKmd.jpeg",NBC Sports Bay Area
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/58a77c74407d1f1877104bdedffc676f623ad8e679172e78cc1988274722079d/1788888890/nbc-sports-bay-area.m3u8
+#EXTINF:-1 tvg-logo="https://media.nbcsportsphiladelphia.com/2023/04/Philly-Landmark.png?resize=1200%2C675&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=85&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;strip=all",NBC Sports Philadelphia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/5dbf32d24aec477c83ff7f151e317d85a7225d83fb05716bdd1cf7982a1eea16/1788888890/nbc-sports-philadelphia.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRsTndvV/tfki7njrm3y8jycbtkrx.jpg",NFL Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/0e963cf57a2e8dbc4afea77203e06984be0f8da536a81b759ae053159f39149e/1788888891/nfl-network.m3u8
+#EXTINF:-1 tvg-logo="https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/lhum6z3hyaga9ahnjow0.png",NHL Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/eb5575b9159e54bdfe8176bc2d12d2c04b62939a985407ba20c5c49111f1f8f5/1788888892/nhl-network.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xS6CMxZD/nick-jr-logo-2023-4.jpg",Nick Jr.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/7c3072b67e80a10a61f33755f9d8fcb207d76c341bce9a8fd0bdabff08452fc4/1788888893/nick-jr..m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSM8bDYh/roger-nickelodeon-graphic-design-format-webp-width-2880-8-Yj-L2u3-KSI20j-HDQ.webp",Nickelodeon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/681f370b76c06465cb645a2dc52c4f2e240000c3f34cef83f707db7bd801ee4e/1788888894/nickelodeon.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XfX32tyx/nicktoons-logo-2023-rebrand-2.png",Nicktoons
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/82d30318e7423ef7adaf9b53481a5ad013af6b155a351acb950a36a0e77963f0/1788888894/nicktoons.m3u8
+#EXTINF:-1 tvg-logo="https://staticeu.sweet.tv/images/cache/v2/channel_banner/COEd/3809-polsat-sport-1-hd.png",Polsat Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/770fbdbc9b849ca4fe90b33b97fe3c216bba7e04c9f713ccfc803aca7bfdcfff/1788888895/polsat-sport-1.m3u8
+#EXTINF:-1 tvg-logo="https://staticeu.sweet.tv/images/cache/v2/channel_banner/COId/3810-polsat-sport-2-hd.png",Polsat Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f81d8953fa12171bcf565911942073707faa2f4284459eb339108c92cf60bfcb/1788888896/polsat-sport-2.m3u8
+#EXTINF:-1 tvg-logo="https://staticeu.sweet.tv/images/cache/v2/channel_banner/COMd/3811-polsat-sport-3-hd.png",Polsat Sport 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a2d5bdb3da05990eb5cbc061cb028c3fb9726a721b53b29ab615e8e3293108aa/1788888897/polsat-sport-3.m3u8
+#EXTINF:-1 tvg-logo="https://staticeu.sweet.tv/images/cache/v2/channel_banner/COUd/3813-polsat-sport-fight-hd.png",Polsat Sport Fight
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/25a202c9e6e133c173d9098fa82d07c883661a2e43cf201fa3f06c43a21b966e/1788888898/polsat-sport-fight.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/premiersports.png",Premier Sports 1 IE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b7988ea19c96164e4cada3b823e34347412c5301e98e1534bc1bb7588dd6f0f9/1788888899/premier-sports-1-ie.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/premiersports.png",Premier Sports 2 IE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/6e2568fa60692ba082144232e4d183be788e38968b8ec5a76d293dd37842d142/1788888900/premier-sports-2-ie.m3u8
+#EXTINF:-1 tvg-logo="https://s3.glbimg.com/v1/AUTH_36abb2af534644878388f516c38b89ac/prod/home-share-1b75cdaa.png",Premiere
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f3b82c6d409ebace60b63fdd69d256accda45c9b3734390bd0a3393e9f79b982/1788888900/premiere.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltb30b537c79808b35/680f2c517c8c98109d720e49/Racer_Network_1920x1080_Presser_V1.jpg",RACER Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/cefee5527ea22c17764b3381bdebfecb83c9d561341bdede5d81bea5def5824a/1788888901/racer-network.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v7vcNY4/Showtime-Logo.webp",Showtime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/7178a655b22e0591f7680a75fbf78e61039815a5ad6232f29ecdb7b066c023fb/1788888902/showtime.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8gCRbv0s/Showtime-2-svg.webp",Showtime 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/cb4021481a68a8c04e53c39feb8f8152f68a9dc1220245e9d19ebd78c9470d3e/1788888903/showtime-2.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1t5fNwpQ/Showtime-Closing-2013.webp",Showtime Extreme
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/cbd5938fa031ccdb24644e8ed4e358cba1b747fd8c0d36c26e6faf2819229861/1788888904/showtime-extreme.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1t5fNwpQ/Showtime-Closing-2013.webp",Showtime Family Zone
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d9deee83373380946f2ce700ab261bc58fcae9f85c941054c103a099f455f869/1788888905/showtime-family-zone.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1t5fNwpQ/Showtime-Closing-2013.webp",Showtime Next
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b7b51393ee5f5d4150588cb46bceb4ca57999e8b3e21630435a6b2d77402e208/1788888905/showtime-next.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1t5fNwpQ/Showtime-Closing-2013.webp",Showtime Women
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/bf08b5f1181beec6d1326c1b2dd8214624330efcd4207bf948b68c0d5127995e/1788888906/showtime-women.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 1 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/e1a3139f891b7a5220a0f88e2fa2d648915c6ce852508b7ccd4a18d28da3821c/1788888907/sky-sport-1-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 2 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/08dd0e0262161bc8c4d273abbe3b57ee5856c3f1869e5f78a514f6432e5b8231/1788888908/sky-sport-2-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 3 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d7ef998721b5ab4ec95bef28499901380d0ba285a4cf37229fa6fadbce198212/1788888909/sky-sport-3-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 4 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/8323a598e45b98150ffc55f6682e7340d20a11a210fcbdf5830a8cff66f37799/1788888910/sky-sport-4-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 5 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/78972b6bbb5af5f7058bb8f3244a9087a69c85d02fcda23a9a0af4df8eba4593/1788888910/sky-sport-5-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 6 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/e5aeccdc4384af27262fbbdba421c93186c6952cd50d5d1f8793b59642b23bbc/1788888911/sky-sport-6-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 7 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b5fa4f9b4317ce08b24e5996fdd036480e62773bb8148a20bea39a055547924e/1788888912/sky-sport-7-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 8 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/449fcfbca9e01e0023437c294bd07a5c482a53e2327b17e92f579ce6cadb8ccf/1788888913/sky-sport-8-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport 9 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c44ba9f8fc98951ab9f9d80a8af018ccee0131dbcf70125d1d34d9146c223f44/1788888914/sky-sport-9-nz.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4NvkZst/Untitled-design.png",Sky Sport Select NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/acc8e75a6e119d4ab9131afebc4fb4884b8a9eefd50ac518767cf140ce545a5d/1788888915/sky-sport-select-nz.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/skysportsaction.png",Sky Sports Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/db10ba8bfee8b284d241d8fda710cbfc49340a25d8529956e785a462fa70d41f/1788888923/sky-sports-action.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/17/07/2048x1152/skysports-sky-sports-cricket-podcast-sky-cricket-podcast_4004801.jpg",Sky Sports Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ae33757b2821241666e8ae48c4c7eddd5c2c65bfb28223120addfc3a293a7444/1788888924/sky-sports-cricket.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/21/03/1600x900/skysports-f1-2021-graphic_5299452.png",Sky Sports F1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/120de3633b33df9d345d52be9432fcfd7fedf1d1340053358c591a97954b6a98/1788888925/sky-sports-f1.m3u8
+#EXTINF:-1 tvg-logo="https://images.squarespace-cdn.com/content/v1/6380a5b12f7b6f632e16ce77/46d62da8-e650-4d2b-a5bc-48a5648edb8e/Beth_Mead.jpg",Sky Sports Football
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/532195ed07f159469c9ef598d6e15dbbab5cba4b785c59878e5290a5d0dfa458/1788888926/sky-sports-football.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/23/05/1600x900/skysports-golf-sky-sports-golf_6158933.jpg",Sky Sports Golf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/41e1bb56c6d4be10cedd365cf2aebbb8107dd4c1b8bebf176684c3616e2b68c4/1788888927/sky-sports-golf.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/17/07/1600x900/skysports-all-new-rebrand-f1-premier-league-golf-cricket_4001810.jpg",Sky Sports Main Event
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/324126947675131381f4188e37096607e7c21ec7eb6b7c7111aaaa4d0d6bd180/1788888927/sky-sports-main-event.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/Sky_Sports_Mix_Generic_ID_2017.webp",Sky Sports Mix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c826fbdcf719595b6efe47c184a4fc496bc8f244d6cbb35fa3030389f356260b/1788888928/sky-sports-mix.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/image.jpg",Sky Sports News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/5bd7ebeb60103f72787c728ecc5932d37166ffb76076a0f3a02ea3e31839face/1788888929/sky-sports-news.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/25/06/2048x1152/skysports-premier-league-fixtures_6937276.jpg",Sky Sports Premier League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/c5e56aa4220107de624b87602f2be6cd2e5b6085fbcd9dcfb3ce2fc8244ee3c3/1788888930/sky-sports-premier-league.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/23/07/2048x1152/skysports-racing-league-sky-sports-racing_6230990.jpg",Sky Sports Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d6b90304459f7e928010be7450887666aad233c107142fe6232e4666dbcefc3e/1788888931/sky-sports-racing.m3u8
+#EXTINF:-1 tvg-logo="https://e0.365dm.com/24/01/2048x1152/skysports-sky-sports-tennis_6437709.jpg",Sky Sports Tennis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f7827afb9d6f883f3e39b5f96d571288067db3758edff6df87726c1541b640bf/1788888932/sky-sports-tennis.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",Sony Sports Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/6bad5c7021e869d7b00bf683994c9dbd53e6d531f275e0dd5a643701a5ba59ff/1788888932/sony-sports-network.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",Sony Sports Network 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d343909f31de88b17766ee44bfcd44061ddadcfdc4816a074714370f6023f194/1788888933/sony-sports-network-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",Sony Sports Network 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/3777654c96bfcfc78e16c083317048a4c5bf2ed0990366f01707129ff8f35316/1788888934/sony-sports-network-3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",Sony Sports Network 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/eac1d6f7a8778383faef0bdbe6f98830e64c8f9e09928da121e47a0833f7466c/1788888935/sony-sports-network-4.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",Sony Sports Network 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/44dadbe3b3d62dbcf91a72d22f2d06e28416008854aeac68ecd35f10246250c3/1788888936/sony-sports-network-5.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=712wbfqz8apl1k09rf681eqxd_image-header_pDach_1661948855000&amp;amp;amp;quality=70",SPORTDIGITAL FUSSBALL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/73ba19b7079ccab7d5c5fd19292fe5554f8bd9073222bf85eaaf22d767328e49/1788888937/sportdigital-fussball.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",Sport TV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/9c50280e5ce3888a2a936d8288e053d0708f01d6075a3b85de45bebb4882a88b/1788888937/sport-tv1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",Sport TV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/b89f8e3968f1fdea44d572033aea1fe02f8ea0e1396c7449fb135f7a9caa019f/1788888938/sport-tv2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",Sport TV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/0d426a99e6d347bbc9ead265b5d792d9e3d488cd1e151c9a57634f3cbab738ee/1788888939/sport-tv3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",Sport TV4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/77a5e401a59278250c491564f186a98acc60d761d928233d599a40db3c5afb32/1788888940/sport-tv4.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",Sport TV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/050409194cb18602b14217645eb191a99fb96bdb002289d19d41701b846343c7/1788888941/sport-tv5.m3u8
+#EXTINF:-1 tvg-logo="https://careers.starz.com/wp-content/uploads/2025/01/STARZ-LOGO-IMAGE.png",STARZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/2bfbecc7706980b16ddae7f2b0e25516077474d866abddfc003f6e72bdae2004/1788888942/starz.m3u8
+#EXTINF:-1 tvg-logo="https://careers.starz.com/wp-content/uploads/2025/01/STARZ-LOGO-IMAGE.png",STARZ Cinema
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/d2b7f5e9f58d73e4f7f2e192c0659994f9526efce48ed8f6d8145a2450d63d76/1788888942/starz-cinema.m3u8
+#EXTINF:-1 tvg-logo="https://careers.starz.com/wp-content/uploads/2025/01/STARZ-LOGO-IMAGE.png",STARZ Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/5ab9ee44d4db0fceb951bd5b27b63eedf12c49d7a964b3112d3f5ccf50f6fe84/1788888943/starz-comedy.m3u8
+#EXTINF:-1 tvg-logo="https://careers.starz.com/wp-content/uploads/2025/01/STARZ-LOGO-IMAGE.png",STARZ Kids and Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/f327a18c570e5f8d4b16cb7ad7812cebf29f8a8ba62e42116bc300539949ebd2/1788888944/starz-kids-and-family.m3u8
+#EXTINF:-1 tvg-logo="https://assets.goal.com/images/v3/blt1be56273baf0440d/syfy%20logo.jpg?auto=webp&amp;amp;amp;amp;amp;amp;amp;amp;format=pjpg&amp;amp;amp;amp;amp;amp;amp;amp;width=3840&amp;amp;amp;amp;amp;amp;amp;amp;quality=60",SYFY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/696847dc43159182f81749a1b291458f1b2628be666b693406f4754154eea479/1788888945/syfy.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sanity.io/images/1pn9obcz/production/a6971fbe09c85f2deeb480fc494a39219d039135-1920x1080.jpg",TBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/970c1453f6feadd70b36602763a9a9f3c688710fdd49448f57128b3a157605bd/1788888946/tbs.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3yCJDVrW/Teen-Nick-2023.webp",Teenick
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/1f2ab43f18b485dc7e0a9c18480def471a80ab79aea2f2a04014f785daa64a60/1788888947/teenick.m3u8
+#EXTINF:-1 tvg-logo="https://media-cldnry.s-nbcnews.com/image/upload/newscms/2020_20/3352176/telemundo-social-default.png",Telemundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/9e5f34006d0c6f504e180f2fad8cf39c60d2830f2f0923809e7ce9356e60b09f/1788888947/telemundo.m3u8
+#EXTINF:-1 tvg-logo="https://s10019.cdn.ncms.io/wp-content/uploads/2026/05/tenn2.jpg.jpeg",Tennis Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/ff8c4073af32b129900b67103810f10c643921b781cd7bbc37eeda90d40c1160/1788888949/tennis-channel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bRJqL6WK/LWRBPBUMCVFA3-G5-Q4-ZH3-XJYDNY.avif",The Weather Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/162cefac841e262a7142143d3ab138be60e24622115d978ca2ec1b949b60c289/1788888949/the-weather-channel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/F-AHKcxi3pY/maxresdefault.jpg",TNT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/dcc1fbc1aef74e1b62e347d620cf3bcd4f197f82cc946dd45b96275a34f75b6c/1788888950/tnt.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/y3oPitXYAwGJnyTHFYo5qB.jpeg",TNT Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/0560b5b13af2260356e06109083130516f4aa7217f4d6e6b212a299717bc5482/1788888951/tnt-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/y3oPitXYAwGJnyTHFYo5qB.jpeg",TNT Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/2563e18fa138e4f29cc81ac33776652a0417350d5c7b1440addd32fd77acbaed/1788888952/tnt-sports-2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/y3oPitXYAwGJnyTHFYo5qB.jpeg",TNT Sports 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/93c3679f2bee8d96340894568b6721230f906ace94834771cc3e09ec4a4c44de/1788888953/tnt-sports-3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/y3oPitXYAwGJnyTHFYo5qB.jpeg",TNT Sports 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/82e8254054d1781ba1e19401acc04ef2d2a97d0534a43aa73eecfde37b68ec9a/1788888953/tnt-sports-4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DfGcnjXY/Header-tru-TV.webp",TruTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/4f148b894e9a449df66cd2eef603d4b86436cda162bc4c8dcb0b2af5350a0482/1788888954/trutv.m3u8
+#EXTINF:-1 tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg",TSN1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/74b93ed16bf221545739415e40aef71053e72675afcbfb2ad5ed3533056d8aac/1788888955/tsn1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.aptoide.com/imgs/e/e/6/ee65573e3ed2c5fcafa0191860afdf51_fgraphic.png",TUDN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/a04258bd77c027901938ab2fa4016588adbfcc41fe7490d644ea503c0995e2b9/1788888956/tudn.m3u8
+#EXTINF:-1 tvg-logo="https://assets.goal.com/images/v3/blta396e76391fffdfa/TyC_Sports_logo.jpg",TYC Sports Internacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/65d6db72b6f21c3fc315a7141b516c3b1a942763707236b28aa1af1856b2a5b7/1788888957/tyc-sports-internacional.m3u8
+#EXTINF:-1 tvg-logo="https://variety.com/wp-content/uploads/2013/10/usa-network-logo1.jpg",USA Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/bc9d5fa6e62db2e3a7f2440e17c5f56ed5f177a0cbc419035282e705d9e1137a/1788888965/usa-network.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/81AEkpHaIPL._SL1920_.png",WAPA America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/363cc49e54b309696f26f60615e05970a1c8031ccd4ea1c948b36abcdb7d930f/1788888965/wapa-america.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pBzhsJ17/WAPA-Deportes.jpg",WAPA Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/5556403ad2bb8df6bfba03cc3e8406bddf1d1ce95dfb28ade131be00047dd688/1788888966/wapa-deportes.m3u8
+#EXTINF:-1 tvg-logo="https://mgpindia.com/wp-content/uploads/2021/10/willow-logo.jpg",Willow Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/789a2cd492b95875672a3e57ea9c57a4f1d761823b28d00929229a1e03ae97c1/1788888967/willow-cricket.m3u8
+#EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/1920/1080/languages/WILLOW-2.jpg",Willow Cricket 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://timst.cfd/
+https://epidd.hundxvision.co.uk/main/secure/3c08c4c200b5e4e7f6765fb949adaaa0897e2378b9c5e1026bdc0142ca58ea85/1788888968/willow-cricket-2.m3u8
